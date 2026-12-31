@@ -82,8 +82,8 @@ export default function FishDetail() {
       )}
 
       <Callout tone="amber" icon="📜" title="Size & creel limits">
-        Limits for {name} vary by water body. Check the current {location.regulations.agency} rules before keeping any fish.{' '}
-        <Link to="/learn/safety" className="font-semibold underline">Regulations & advisories</Link>
+        Limits for {name} depend on where you catch it. Look up your spot before keeping any fish.{' '}
+        <Link to="/learn/rules" className="font-semibold underline">Fishing laws by spot</Link>
       </Callout>
     </div>
   );

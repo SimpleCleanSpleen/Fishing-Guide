@@ -390,5 +390,283 @@
       ]
     }
   ],
-  "spotsCredit": "Suggested spots, descriptions and tips were written by Claude (an AI assistant made by Anthropic) from general knowledge, with locations checked against OpenStreetMap and Esri aerial imagery. They can be wrong: verify access and rules locally."
+  "spotsCredit": "Suggested spots, descriptions and tips were written by Claude (an AI assistant made by Anthropic) from general knowledge, with locations checked against OpenStreetMap and Esri aerial imagery. They can be wrong: verify access and rules locally.",
+  "rules": {
+    "checked": "December 30, 2026",
+    "edition": "Maryland's 2026 guide, plus the DNR changes that start January 1, 2027. Dates shown as 2026 may shift in the 2027 guide.",
+    "base": {
+      "Largemouth Bass": {
+        "keep": "5 a day, all bass combined",
+        "size": "12 inches or longer",
+        "note": "Only June 16 to the end of February. Release all bass March 1 to June 15."
+      },
+      "Smallmouth Bass": {
+        "keep": "5 a day, all bass combined",
+        "size": "12 inches or longer",
+        "note": "Only June 16 to the end of February. Release all bass March 1 to June 15."
+      },
+      "Bluegill": {
+        "keep": "15 a day, all sunfish combined",
+        "size": "Any size"
+      },
+      "Pumpkinseed": {
+        "keep": "15 a day, all sunfish combined",
+        "size": "Any size"
+      },
+      "Green Sunfish": {
+        "keep": "15 a day, all sunfish combined",
+        "size": "Any size"
+      },
+      "Redear Sunfish": {
+        "keep": "15 a day, all sunfish combined",
+        "size": "Any size"
+      },
+      "Rock Bass": {
+        "keep": "15 a day, all sunfish combined",
+        "size": "Any size"
+      },
+      "Crappie": {
+        "keep": "15 a day",
+        "size": "Any size"
+      },
+      "Channel Catfish": {
+        "keep": "5 a day",
+        "size": "Any size"
+      },
+      "Rainbow Trout": {
+        "keep": "2 a day, all trout combined",
+        "size": "Any size",
+        "note": "You need a trout stamp to keep trout."
+      },
+      "Yellow Perch": {
+        "keep": "5 a day",
+        "size": "9 inches or longer"
+      },
+      "White Perch": {
+        "keep": "No daily limit",
+        "size": "Any size"
+      },
+      "Common Carp": {
+        "keep": "15 a day",
+        "size": "Any size"
+      },
+      "Chain Pickerel": {
+        "keep": "5 a day",
+        "size": "14 inches or longer"
+      },
+      "Northern Snakehead": {
+        "keep": "No daily limit",
+        "size": "Any size",
+        "note": "Invasive. Kill it if you keep it: having a live one is illegal."
+      },
+      "Striped Bass": {
+        "keep": "None from rivers and streams",
+        "size": "Release all sizes",
+        "release": true
+      }
+    },
+    "waters": [
+      {
+        "id": "tidal",
+        "name": "Chesapeake Bay and tidal Severn River",
+        "spots": [
+          "seed-md-fort-smallwood",
+          "seed-md-downs-park",
+          "seed-md-jonas-green",
+          "seed-md-sandy-point"
+        ],
+        "summary": "Striped bass (rockfish) may be kept only on certain dates, and not at all from December 6 to April 30.",
+        "limits": {
+          "Northern Snakehead": {
+            "keep": "No daily limit",
+            "size": "Any size",
+            "note": "Invasive. Kill it if you keep it: having a live one is illegal."
+          },
+          "Largemouth Bass": {
+            "keep": "5 a day, all bass combined",
+            "size": "12 inches or longer",
+            "note": "15 inches or longer from March 1 to June 15."
+          },
+          "Smallmouth Bass": {
+            "keep": "5 a day, all bass combined",
+            "size": "12 inches or longer",
+            "note": "15 inches or longer from March 1 to June 15."
+          },
+          "Striped Bass": {
+            "keep": "1 a day in season. None from December 6 to April 30.",
+            "size": "19 to 24 inches, in season only",
+            "note": "Release them all outside the open dates below."
+          },
+          "White Perch": {
+            "keep": "No daily limit",
+            "size": "Any size on hook and line"
+          },
+          "Spot": {
+            "keep": "50 a day",
+            "size": "Any size"
+          },
+          "Atlantic Croaker": {
+            "keep": "25 a day",
+            "size": "9 inches or longer"
+          },
+          "Blue Catfish": {
+            "keep": "No daily limit",
+            "size": "Any size",
+            "note": "Invasive. The state wants you to keep them."
+          },
+          "Channel Catfish": {
+            "keep": "No daily limit",
+            "size": "Any size"
+          },
+          "Chain Pickerel": {
+            "keep": "10 a day",
+            "size": "14 inches or longer",
+            "note": "Closed March 15 to April 30."
+          },
+          "Yellow Perch": {
+            "keep": "5 a day",
+            "size": "9 inches or longer"
+          }
+        },
+        "replaceBase": true,
+        "notes": [
+          "Striped bass (rockfish) dates, from the 2026 guide: January to April catch-and-release only. May 1 to 31, keeping is allowed only in parts of the main Bay. June 1 to July 31 and September 1 to December 5, 1 a day, 19 to 24 inches. August is fully closed, even to catch-and-release. December 6 to 31 catch-and-release only.",
+          "From March 1 to May 31, don't fish for striped bass at all in designated spawning areas. Check the DNR maps.",
+          "Fishing bait for striped bass takes a circle hook. You may not have a striped bass while fishing between midnight and 5 a.m."
+        ],
+        "sources": [
+          {
+            "label": "MD Bay & tidal limits",
+            "url": "https://www.eregulations.com/maryland/fishing/chesapeake-bay-seasons-sizes-limits"
+          },
+          {
+            "label": "MD striped bass seasons",
+            "url": "https://www.eregulations.com/maryland/fishing/striped-bass"
+          },
+          {
+            "label": "DNR striped bass maps",
+            "url": "https://dnr.maryland.gov/fisheries/Pages/sb_reg_maps.aspx"
+          }
+        ]
+      },
+      {
+        "id": "waterford",
+        "name": "Lake Waterford",
+        "spots": [
+          "seed-md-lake-waterford"
+        ],
+        "summary": "Statewide non-tidal limits.",
+        "limits": {
+          "Yellow Perch": {
+            "keep": "10 a day",
+            "size": "Any size"
+          }
+        },
+        "notes": [
+          "It isn't on the 2026 put-and-take trout list, so the statewide limit of 2 trout applies.",
+          "The Magothy River for 3,300 feet below the dam is closed to all fishing in February, March and April."
+        ],
+        "sources": [
+          {
+            "label": "MD freshwater limits",
+            "url": "https://www.eregulations.com/maryland/fishing/freshwater-seasons-sizes-limits/"
+          },
+          {
+            "label": "MD put-and-take trout areas",
+            "url": "https://www.eregulations.com/maryland/fishing/put-and-take-trout-fishing-areas"
+          }
+        ]
+      },
+      {
+        "id": "severn-run",
+        "name": "Severn Run",
+        "spots": [
+          "seed-md-severn-run"
+        ],
+        "summary": "Stocked trout water above MD 3: 5 trout a day. Closed to all fishing for part of March.",
+        "limits": {
+          "Rainbow Trout": {
+            "keep": "5 a day, all trout combined",
+            "size": "Any size",
+            "note": "You need a trout stamp to keep trout. Release all brook trout."
+          }
+        },
+        "notes": [
+          "In March, stocked areas marked \"Closure 1\" shut to all fishing until opening day (March 8 to 28 in 2026). Check the DNR for the 2027 dates. Severn Run above MD 3 is Closure 1.",
+          "From the MD 3 bridge down for 2,400 feet, all fishing is closed in February, March and April."
+        ],
+        "sources": [
+          {
+            "label": "MD freshwater limits",
+            "url": "https://www.eregulations.com/maryland/fishing/freshwater-seasons-sizes-limits/"
+          },
+          {
+            "label": "MD put-and-take trout areas",
+            "url": "https://www.eregulations.com/maryland/fishing/put-and-take-trout-fishing-areas"
+          }
+        ]
+      },
+      {
+        "id": "refuge",
+        "name": "Patuxent Research Refuge",
+        "spots": [
+          "seed-md-lake-allen"
+        ],
+        "summary": "Call the refuge first: Lake Allen is not named on its current fishing sheet.",
+        "limits": {
+          "Yellow Perch": {
+            "keep": "10 a day",
+            "size": "Any size"
+          }
+        },
+        "notes": [
+          "The refuge's 2026 sheet names Cash Lake (April to September) and several North Tract waters, but not Lake Allen. Call 301-497-5772 before you drive out.",
+          "Store-bought worms and lures only. No lead sinkers and no wading."
+        ],
+        "sources": [
+          {
+            "label": "Patuxent refuge fishing rules (PDF)",
+            "url": "https://www.fws.gov/sites/default/files/documents/2026-10/patuxent-fishing-regs-2026-1.pdf"
+          },
+          {
+            "label": "MD freshwater limits",
+            "url": "https://www.eregulations.com/maryland/fishing/freshwater-seasons-sizes-limits/"
+          }
+        ]
+      }
+    ],
+    "release": [
+      "Striped bass outside the open dates or outside 19 to 24 inches.",
+      "American shad, hickory shad, river herring (alewife and blueback) and sturgeon: closed. Release them.",
+      "Brook trout in stocked \"put-and-take\" areas.",
+      "Bass from March 1 to June 15 in non-tidal water.",
+      "Any fish under the minimum length, out of season, or past your daily limit.",
+      "Any fish you can't identify. If you aren't sure, release it."
+    ],
+    "basics": [
+      "Carry your license. Anglers 16 and older need one, and the type depends on whether the water is tidal.",
+      "Measure on a flat ruler with the mouth closed before you decide to keep a fish.",
+      "Bass, chain pickerel, walleye and striped bass can't be used as bait.",
+      "You can have at most two daily limits of most non-tidal fish in your possession.",
+      "Never move live fish to different water, and don't dump leftover bait."
+    ],
+    "links": [
+      {
+        "label": "MD Bay & tidal limits",
+        "url": "https://www.eregulations.com/maryland/fishing/chesapeake-bay-seasons-sizes-limits"
+      },
+      {
+        "label": "MD striped bass seasons",
+        "url": "https://www.eregulations.com/maryland/fishing/striped-bass"
+      },
+      {
+        "label": "MD freshwater limits",
+        "url": "https://www.eregulations.com/maryland/fishing/freshwater-seasons-sizes-limits/"
+      },
+      {
+        "label": "DNR rule changes",
+        "url": "https://dnr.maryland.gov/fisheries/Pages/regulations/changes.aspx"
+      }
+    ]
+  }
 }

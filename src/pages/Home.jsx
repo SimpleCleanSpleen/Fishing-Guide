@@ -104,10 +104,11 @@ export default function Home() {
 
       <Callout icon="🎓" title={`Tip of the day: ${tip[0]}`}>{tip[1]}</Callout>
 
-      <div className="grid gap-3 sm:grid-cols-3">
+      <div className="grid gap-3 sm:grid-cols-2">
         <LinkCard to="/learn/basics" icon="🎯" title="Fishing Basics">Casting, hook sets, handling and release.</LinkCard>
         <LinkCard to="/learn/gear" icon="🧰" title={tackle.boxName}>{tackle.personal ? 'When & how to use every item you own.' : 'What to buy first and how to rig it.'}</LinkCard>
-        <LinkCard to="/learn/safety" icon="⚠️" title="Safety, Advisories & Rules">Fish consumption advisories and license info.</LinkCard>
+        <LinkCard to="/learn/rules" icon="📜" title="Fishing Laws & Safe Handling">What you can keep, what goes back, and which fish can cut you.</LinkCard>
+        <LinkCard to="/learn/safety" icon="⚠️" title="Safety & Advisories">Which fish are safe to eat, and bank safety.</LinkCard>
       </div>
     </div>
   );

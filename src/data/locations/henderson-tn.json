@@ -52,22 +52,27 @@
     ],
     "tips": [
       "Keep your license on you (the Go Outdoors TN app can store it on your phone).",
-      "Tennessee usually holds a Free Fishing Day in early June when no license is needed. Check TWRA for the date.",
+      "Free Fishing Day is Saturday, June 12, 2027: no license needed on public water. Kids 15 and under fish free June 12-18.",
       "Pickwick Lake borders Alabama and Mississippi. Check TWRA for the current reciprocal license rules before fishing across the state line."
     ]
   },
   "license": {
     "general": "Tennessee fishing license (ages 13+)",
-    "trout": "Check whether you need TWRA's trout add-on to fish for or keep trout"
+    "trout": "TWRA trout license, needed to fish for trout (even catch-and-release)"
   },
   "advisories": {
     "agency": "Tennessee Department of Environment & Conservation (TDEC)",
-    "summary": "Few of the waters around Henderson are on TDEC's main posted list, but the list changes and covers mercury and PCBs in some reservoirs. Check the current TDEC list before you keep fish to eat, especially big catfish and bass from the Tennessee River.",
+    "summary": "Several waters in this guide are on the TDEC list for mercury or PCBs. These are precautionary advisories: children, pregnant women and nursing mothers should not eat the listed fish, and everyone else should limit them to one meal a month. The list changes, so check it before you keep fish to eat.",
     "items": [
       {
-        "title": "Large reservoirs and rivers",
-        "level": "Check current list",
-        "detail": "TDEC posts precautionary advisories for mercury or PCBs on some Tennessee reservoirs. Children, pregnant or nursing women, and women who may become pregnant should follow the strictest guidance and eat fewer large, older fish."
+        "title": "Mercury in bass",
+        "level": "Precautionary",
+        "detail": "Largemouth bass in Lake Placid (Chickasaw State Park) and Beech Lake. All black bass in the Hatchie River between Highway 100 and Highway 64 near Bolivar."
+      },
+      {
+        "title": "PCBs in catfish",
+        "level": "Precautionary",
+        "detail": "All catfish in the Tennessee part of Pickwick Reservoir, above Pickwick Dam."
       },
       {
         "title": "After heavy rain",
@@ -77,8 +82,8 @@
     ],
     "links": [
       {
-        "label": "TDEC water quality & posted streams",
-        "url": "https://www.tn.gov/environment/program-areas/wr-water-resources/water-quality.html"
+        "label": "TDEC fish advisories",
+        "url": "https://www.tn.gov/environment/program-areas/wr-water-resources/watershed-stewardship/bacteriological-and-fishing-advisories.html"
       },
       {
         "label": "TDEC home",
@@ -434,5 +439,437 @@
       ]
     }
   ],
-  "spotsCredit": "Suggested spots, descriptions and tips were written by Claude (an AI assistant made by Anthropic) from general knowledge and public listings. Coordinates were not checked against a map and may be off: verify access and rules locally."
+  "spotsCredit": "Suggested spots, descriptions and tips were written by Claude (an AI assistant made by Anthropic) from general knowledge and public listings. Coordinates were not checked against a map and may be off: verify access and rules locally.",
+  "rules": {
+    "checked": "December 30, 2026",
+    "edition": "TWRA's 2026-27 rules. Proposed changes for 2027-28 would start August 1, 2027 if approved.",
+    "base": {
+      "Largemouth Bass": {
+        "keep": "5 a day, all black bass combined",
+        "size": "Any size"
+      },
+      "Smallmouth Bass": {
+        "keep": "5 a day, all black bass combined",
+        "size": "Any size"
+      },
+      "Spotted Bass": {
+        "keep": "5 a day, all black bass combined",
+        "size": "Any size"
+      },
+      "Bluegill": {
+        "keep": "No daily limit",
+        "size": "Any size"
+      },
+      "Redear Sunfish": {
+        "keep": "20 a day",
+        "size": "Any size"
+      },
+      "Green Sunfish": {
+        "keep": "No daily limit",
+        "size": "Any size"
+      },
+      "Rock Bass": {
+        "keep": "20 a day",
+        "size": "Any size"
+      },
+      "Crappie": {
+        "keep": "30 a day",
+        "size": "Any size"
+      },
+      "Channel Catfish": {
+        "keep": "No daily limit, but only one over 34 inches a day",
+        "size": "Any size"
+      },
+      "Blue Catfish": {
+        "keep": "No daily limit, but only one over 34 inches a day",
+        "size": "Any size"
+      },
+      "Flathead Catfish": {
+        "keep": "No daily limit, but only one over 34 inches a day",
+        "size": "Any size"
+      },
+      "Sauger": {
+        "keep": "10 a day",
+        "size": "15 inches or longer"
+      },
+      "Walleye": {
+        "keep": "5 a day",
+        "size": "16 inches or longer"
+      },
+      "White Bass": {
+        "keep": "15 a day",
+        "size": "Any size"
+      },
+      "Striped Bass": {
+        "keep": "2 a day, combined with hybrid striped bass",
+        "size": "15 inches or longer"
+      },
+      "Freshwater Drum": {
+        "keep": "No daily limit",
+        "size": "Any size"
+      },
+      "Common Carp": {
+        "keep": "No daily limit",
+        "size": "Any size"
+      },
+      "Skipjack Herring": {
+        "keep": "100 a day",
+        "size": "Any size"
+      },
+      "Rainbow Trout": {
+        "keep": "7 a day, all trout combined",
+        "size": "Any size",
+        "note": "You need the trout license to fish for trout."
+      }
+    },
+    "waters": [
+      {
+        "id": "placid",
+        "name": "Lake Placid (Chickasaw State Park)",
+        "spots": [
+          "seed-hn-lake-placid"
+        ],
+        "summary": "Release every bass from 14 to 18 inches.",
+        "limits": {
+          "Largemouth Bass": {
+            "keep": "10 a day, only one over 18 inches",
+            "size": "Release 14 to 18 inches"
+          },
+          "Smallmouth Bass": {
+            "keep": "10 a day, only one over 18 inches",
+            "size": "Release 14 to 18 inches"
+          },
+          "Spotted Bass": {
+            "keep": "10 a day, only one over 18 inches",
+            "size": "Release 14 to 18 inches"
+          },
+          "Crappie": {
+            "keep": "15 a day",
+            "size": "Any size"
+          },
+          "Channel Catfish": {
+            "keep": "5 a day, channel and blue combined",
+            "size": "Any size"
+          },
+          "Blue Catfish": {
+            "keep": "5 a day, channel and blue combined",
+            "size": "Any size"
+          }
+        },
+        "notes": [
+          "Largemouth here have a mercury advisory: children, pregnant women and nursing mothers should not eat them. Everyone else should stop at one meal a month."
+        ],
+        "sources": [
+          {
+            "label": "TWRA exceptions by lake",
+            "url": "https://www.tn.gov/twra/fishing-regs/fishing-regulation-exceptions.html"
+          },
+          {
+            "label": "TDEC fish advisories",
+            "url": "https://www.tn.gov/environment/program-areas/wr-water-resources/watershed-stewardship/bacteriological-and-fishing-advisories.html"
+          }
+        ]
+      },
+      {
+        "id": "forked-deer",
+        "name": "South Fork Forked Deer River",
+        "spots": [
+          "seed-hn-forked-deer-pinson"
+        ],
+        "summary": "Statewide limits, with 30 crappie a day of any size.",
+        "limits": {},
+        "notes": [
+          "TWRA sets the crappie limit by name for the Forked Deer and its tributaries."
+        ],
+        "sources": [
+          {
+            "label": "TWRA exceptions by lake",
+            "url": "https://www.tn.gov/twra/fishing-regs/fishing-regulation-exceptions.html"
+          },
+          {
+            "label": "TWRA statewide limits",
+            "url": "https://www.tn.gov/twra/fishing-regs/statewide-creel-length-limits.html"
+          }
+        ]
+      },
+      {
+        "id": "mcnatt",
+        "name": "Travis McNatt Lake (Big Hill Pond)",
+        "spots": [
+          "seed-hn-big-hill-pond"
+        ],
+        "summary": "Release every bass. This lake is catch-and-release for bass.",
+        "limits": {
+          "Largemouth Bass": {
+            "keep": "None. Catch and release only.",
+            "size": "Release all sizes",
+            "release": true
+          },
+          "Smallmouth Bass": {
+            "keep": "None. Catch and release only.",
+            "size": "Release all sizes",
+            "release": true
+          },
+          "Spotted Bass": {
+            "keep": "None. Catch and release only.",
+            "size": "Release all sizes",
+            "release": true
+          },
+          "Bluegill": {
+            "keep": "10 a day, bluegill and redear combined",
+            "size": "Any size"
+          },
+          "Redear Sunfish": {
+            "keep": "10 a day, bluegill and redear combined",
+            "size": "Any size"
+          },
+          "Crappie": {
+            "keep": "No daily limit",
+            "size": "Any size"
+          },
+          "Channel Catfish": {
+            "keep": "5 a day, channel and blue combined",
+            "size": "16 inches or longer"
+          },
+          "Blue Catfish": {
+            "keep": "5 a day, channel and blue combined",
+            "size": "16 inches or longer"
+          }
+        },
+        "notes": [
+          "The catch-and-release bass rule is new for 2026-27."
+        ],
+        "sources": [
+          {
+            "label": "TWRA exceptions by lake",
+            "url": "https://www.tn.gov/twra/fishing-regs/fishing-regulation-exceptions.html"
+          }
+        ]
+      },
+      {
+        "id": "hatchie",
+        "name": "Hatchie River",
+        "spots": [
+          "seed-hn-hatchie-bolivar"
+        ],
+        "summary": "Statewide limits, with 30 crappie a day of any size.",
+        "limits": {},
+        "notes": [
+          "Black bass from Highway 100 to Highway 64 near Bolivar have a mercury advisory: children, pregnant women and nursing mothers should not eat them. Everyone else should stop at one meal a month."
+        ],
+        "sources": [
+          {
+            "label": "TWRA exceptions by lake",
+            "url": "https://www.tn.gov/twra/fishing-regs/fishing-regulation-exceptions.html"
+          },
+          {
+            "label": "TDEC fish advisories",
+            "url": "https://www.tn.gov/environment/program-areas/wr-water-resources/watershed-stewardship/bacteriological-and-fishing-advisories.html"
+          }
+        ]
+      },
+      {
+        "id": "kentucky",
+        "name": "Tennessee River below Pickwick Dam (Kentucky Reservoir)",
+        "spots": [
+          "seed-hn-pickwick-tailwater",
+          "seed-hn-saltillo"
+        ],
+        "summary": "Largemouth and smallmouth bass must be 15 inches or longer here.",
+        "limits": {
+          "Largemouth Bass": {
+            "keep": "5 a day, all black bass combined",
+            "size": "15 inches or longer"
+          },
+          "Smallmouth Bass": {
+            "keep": "5 a day, all black bass combined",
+            "size": "15 inches or longer"
+          },
+          "Crappie": {
+            "keep": "20 a day",
+            "size": "10 inches or longer"
+          }
+        },
+        "notes": [
+          "Below the dam, the river is part of Kentucky Reservoir. Above the dam is Pickwick Reservoir, where all black bass (spotted too) must be 15 inches and crappie 9 inches, 30 a day.",
+          "Snagging is closed from Pickwick Dam down to the first moorage cell across from the ramp.",
+          "Skipjack and shad can't be carried away from this water alive.",
+          "Catfish above the dam, in Pickwick Reservoir, have a PCB advisory."
+        ],
+        "sources": [
+          {
+            "label": "TWRA: Kentucky Reservoir",
+            "url": "https://www.tn.gov/content/tn/twra/fishing/where-to-fish/west-tennessee-r1/kentucky-reservoir.html"
+          },
+          {
+            "label": "TWRA statewide limits",
+            "url": "https://www.tn.gov/twra/fishing-regs/statewide-creel-length-limits.html"
+          },
+          {
+            "label": "TDEC fish advisories",
+            "url": "https://www.tn.gov/environment/program-areas/wr-water-resources/watershed-stewardship/bacteriological-and-fishing-advisories.html"
+          }
+        ]
+      },
+      {
+        "id": "beech",
+        "name": "Beech Lake (Lexington)",
+        "spots": [
+          "seed-hn-beech-lake"
+        ],
+        "summary": "Catfish must be 15 inches or longer.",
+        "limits": {
+          "Channel Catfish": {
+            "keep": "5 a day, all catfish combined",
+            "size": "15 inches or longer"
+          },
+          "Blue Catfish": {
+            "keep": "5 a day, all catfish combined",
+            "size": "15 inches or longer"
+          },
+          "Flathead Catfish": {
+            "keep": "5 a day, all catfish combined",
+            "size": "15 inches or longer"
+          }
+        },
+        "notes": [
+          "You need a Beech River Watershed (BRWDA) permit as well as your state license.",
+          "Largemouth here have a mercury advisory: children, pregnant women and nursing mothers should not eat them. Everyone else should stop at one meal a month.",
+          "TWRA stocks trout here in winter (next one planned January 13, 2027)."
+        ],
+        "sources": [
+          {
+            "label": "TWRA exceptions by lake",
+            "url": "https://www.tn.gov/twra/fishing-regs/fishing-regulation-exceptions.html"
+          },
+          {
+            "label": "TDEC fish advisories",
+            "url": "https://www.tn.gov/environment/program-areas/wr-water-resources/watershed-stewardship/bacteriological-and-fishing-advisories.html"
+          }
+        ]
+      },
+      {
+        "id": "pine",
+        "name": "Pine Lake",
+        "spots": [
+          "seed-hn-pine-lake"
+        ],
+        "summary": "Up to 10 largemouth a day. Catfish must be 15 inches or longer.",
+        "limits": {
+          "Largemouth Bass": {
+            "keep": "10 a day",
+            "size": "Any size"
+          },
+          "Channel Catfish": {
+            "keep": "5 a day, all catfish combined",
+            "size": "15 inches or longer"
+          },
+          "Blue Catfish": {
+            "keep": "5 a day, all catfish combined",
+            "size": "15 inches or longer"
+          },
+          "Flathead Catfish": {
+            "keep": "5 a day, all catfish combined",
+            "size": "15 inches or longer"
+          }
+        },
+        "notes": [
+          "You need a Beech River Watershed (BRWDA) permit as well as your state license."
+        ],
+        "sources": [
+          {
+            "label": "TWRA exceptions by lake",
+            "url": "https://www.tn.gov/twra/fishing-regs/fishing-regulation-exceptions.html"
+          }
+        ]
+      },
+      {
+        "id": "natchez",
+        "name": "Brown's Creek and Pin Oak lakes (Natchez Trace)",
+        "spots": [
+          "seed-hn-browns-creek",
+          "seed-hn-pin-oak"
+        ],
+        "summary": "Release every largemouth from 18 to 25 inches.",
+        "limits": {
+          "Largemouth Bass": {
+            "keep": "10 a day, only one over 25 inches",
+            "size": "Release 18 to 25 inches"
+          },
+          "Bluegill": {
+            "keep": "10 a day, bluegill and redear combined",
+            "size": "Any size"
+          },
+          "Redear Sunfish": {
+            "keep": "10 a day, bluegill and redear combined",
+            "size": "Any size"
+          },
+          "Crappie": {
+            "keep": "No daily limit",
+            "size": "Any size"
+          },
+          "Channel Catfish": {
+            "keep": "5 a day, channel and blue combined",
+            "size": "Any size"
+          },
+          "Blue Catfish": {
+            "keep": "5 a day, channel and blue combined",
+            "size": "Any size"
+          }
+        },
+        "notes": [
+          "Brown's Creek is a TWRA Family Fishing Lake, which may need its own permit. Check before you go."
+        ],
+        "sources": [
+          {
+            "label": "TWRA exceptions by lake",
+            "url": "https://www.tn.gov/twra/fishing-regs/fishing-regulation-exceptions.html"
+          },
+          {
+            "label": "TWRA: Brown's Creek Lake",
+            "url": "https://www.tn.gov/twra/fishing/where-to-fish/west-tennessee-r1/browns-creek-lake.html"
+          }
+        ]
+      }
+    ],
+    "release": [
+      "Alligator gar and shovelnose sturgeon: no harvest at all. Put them back immediately.",
+      "Paddlefish (long flat snout): may only be kept April 24 to May 31, 2 a day.",
+      "Any fish shorter than the minimum length, or inside a protected range (\"slot\"), for the water you are on.",
+      "Anything past your daily limit.",
+      "Any fish you can't identify. If you aren't sure, release it."
+    ],
+    "basics": [
+      "Carry your license. An officer may ask to see it and your fish, and refusing the inspection is against the law.",
+      "The $10 \"County of Residence\" license only covers natural bait like worms, crickets and corn in your home county. It does not cover artificial lures or minnows. Check which license you bought.",
+      "Fishing for trout takes the trout license as well (the Annual Trout Supplemental, or a license that includes trout).",
+      "Measure like this: lay the fish on a ruler, close its mouth, and squeeze the tail fin together. Don't stretch the mouth.",
+      "Keep fish whole until you are home. It is illegal to have a fish on the water or bank that has been cut so its species or length can't be told.",
+      "Carry no more than one daily limit while you are out. Your total at home and elsewhere can be two daily limits.",
+      "Use at most 3 hooks per rod. A treble hook counts as one.",
+      "Never move live fish or crayfish to different water, and don't dump leftover bait in the water. Put it in the trash.",
+      "Snagging game fish (jerking a bare hook through them) is illegal.",
+      "It is illegal to sell fish you catch without a commercial license.",
+      "On private land you need the owner's permission.",
+      "In state parks: no digging for bait and no fishing from road bridges."
+    ],
+    "links": [
+      {
+        "label": "TWRA statewide limits",
+        "url": "https://www.tn.gov/twra/fishing-regs/statewide-creel-length-limits.html"
+      },
+      {
+        "label": "TWRA exceptions by lake",
+        "url": "https://www.tn.gov/twra/fishing-regs/fishing-regulation-exceptions.html"
+      },
+      {
+        "label": "TWRA licenses",
+        "url": "https://www.tn.gov/twra/license-sales.html"
+      },
+      {
+        "label": "TDEC fish advisories",
+        "url": "https://www.tn.gov/environment/program-areas/wr-water-resources/watershed-stewardship/bacteriological-and-fishing-advisories.html"
+      }
+    ]
+  }
 }
