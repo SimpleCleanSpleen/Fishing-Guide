@@ -11,7 +11,7 @@ export default function Safety() {
   return (
     <div className="space-y-4">
       <Link to="/learn" className="text-sm font-medium text-river-700">← Learn</Link>
-      <PageHeader title="Safety, Advisories & Rules" subtitle={location.name} />
+      <PageHeader title="Safety & Advisories" subtitle={location.name} />
 
       <Callout tone="rose" icon="⚠️" title="Always check before you keep fish to eat">
         Advisories change. This page is a beginner summary, not official guidance: confirm on the {advisories.agency} website.
@@ -48,6 +48,7 @@ export default function Safety() {
 
       <section className="card space-y-3 text-sm">
         <h2 className="text-lg font-semibold">📜 License & regulations</h2>
+        <Link to="/learn/rules" className="block font-semibold text-river-700">See what you can keep at each spot →</Link>
         <p className="leading-relaxed">{regulations.summary}</p>
         <ul className="list-disc space-y-1 pl-5">{regulations.tips.map((t) => <li key={t}>{t}</li>)}</ul>
         <LinkList links={regulations.links} />

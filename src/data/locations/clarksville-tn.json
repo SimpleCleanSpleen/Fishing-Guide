@@ -49,13 +49,13 @@
     ],
     "tips": [
       "Keep your license on you (the TWRA On The Go / Go Outdoors TN app can store it on your phone).",
-      "Tennessee usually holds a Free Fishing Day in early June when no license is needed. Check TWRA for the date.",
+      "Free Fishing Day is Saturday, June 12, 2027: no license needed on public water. Kids 15 and under fish free June 12-18.",
       "Military members stationed at Fort Campbell: ask TWRA about resident license eligibility. Fishing on post needs separate Fort Campbell permits."
     ]
   },
   "license": {
     "general": "Tennessee fishing license (ages 13+)",
-    "trout": "Check whether you need TWRA's trout add-on to fish for or keep trout"
+    "trout": "TWRA trout license, needed to fish for trout (even catch-and-release)"
   },
   "advisories": {
     "agency": "Tennessee Department of Environment & Conservation (TDEC)",
@@ -64,7 +64,7 @@
       {
         "title": "Cheatham Reservoir (Cumberland River, upstream of Clarksville)",
         "level": "Precautionary",
-        "detail": "Precautionary advisory for PCBs in certain catfish and black bass (largemouth, smallmouth, spotted). Children, pregnant or nursing women, and women who may become pregnant should not eat these fish from this section; everyone else should limit how often they eat them."
+        "detail": "Precautionary advisory for PCBs: catfish in the whole reservoir, and black bass (largemouth, smallmouth, spotted) in the Nashville stretch, river miles 182 to 200. Children, pregnant women and nursing mothers should not eat these fish. Everyone else should limit them to one meal a month."
       },
       {
         "title": "Some urban creeks and streams",
@@ -79,8 +79,8 @@
     ],
     "links": [
       {
-        "label": "TDEC water quality & posted streams",
-        "url": "https://www.tn.gov/environment/program-areas/wr-water-resources/water-quality.html"
+        "label": "TDEC fish advisories",
+        "url": "https://www.tn.gov/environment/program-areas/wr-water-resources/watershed-stewardship/bacteriological-and-fishing-advisories.html"
       },
       {
         "label": "TDEC home",
@@ -441,7 +441,7 @@
         "Parking",
         "Restrooms (seasonal)"
       ],
-      "advisory": "PCB advisory area: see Safety page.",
+      "advisory": "The PCB advisory covers Cheatham Reservoir, just above this dam. Fish can pass through, so see the Safety page before eating catfish or bass.",
       "photos": [
         {
           "file": "D-Day vessel navigates through Cheatham Lock - 7996403785.jpg",
@@ -463,5 +463,270 @@
       ]
     }
   ],
-  "spotsCredit": "Suggested spots, descriptions and tips were written by Claude (an AI assistant made by Anthropic) from general knowledge, with locations checked against OpenStreetMap and Esri aerial imagery. They can be wrong: verify access and rules locally."
+  "spotsCredit": "Suggested spots, descriptions and tips were written by Claude (an AI assistant made by Anthropic) from general knowledge, with locations checked against OpenStreetMap and Esri aerial imagery. They can be wrong: verify access and rules locally.",
+  "rules": {
+    "checked": "December 30, 2026",
+    "edition": "TWRA's 2026-27 rules. Proposed changes for 2027-28 would start August 1, 2027 if approved.",
+    "base": {
+      "Largemouth Bass": {
+        "keep": "5 a day, all black bass combined",
+        "size": "Any size"
+      },
+      "Smallmouth Bass": {
+        "keep": "5 a day, all black bass combined",
+        "size": "Any size"
+      },
+      "Spotted Bass": {
+        "keep": "5 a day, all black bass combined",
+        "size": "Any size"
+      },
+      "Bluegill": {
+        "keep": "No daily limit",
+        "size": "Any size"
+      },
+      "Redear Sunfish": {
+        "keep": "20 a day",
+        "size": "Any size"
+      },
+      "Green Sunfish": {
+        "keep": "No daily limit",
+        "size": "Any size"
+      },
+      "Rock Bass": {
+        "keep": "20 a day",
+        "size": "Any size"
+      },
+      "Crappie": {
+        "keep": "15 a day",
+        "size": "10 inches or longer"
+      },
+      "Channel Catfish": {
+        "keep": "No daily limit, but only one over 34 inches a day",
+        "size": "Any size"
+      },
+      "Blue Catfish": {
+        "keep": "No daily limit, but only one over 34 inches a day",
+        "size": "Any size"
+      },
+      "Flathead Catfish": {
+        "keep": "No daily limit, but only one over 34 inches a day",
+        "size": "Any size"
+      },
+      "Sauger": {
+        "keep": "10 a day",
+        "size": "15 inches or longer"
+      },
+      "Walleye": {
+        "keep": "5 a day",
+        "size": "16 inches or longer"
+      },
+      "White Bass": {
+        "keep": "15 a day",
+        "size": "Any size"
+      },
+      "Striped Bass": {
+        "keep": "2 a day, combined with hybrid striped bass",
+        "size": "15 inches or longer"
+      },
+      "Freshwater Drum": {
+        "keep": "No daily limit",
+        "size": "Any size"
+      },
+      "Common Carp": {
+        "keep": "No daily limit",
+        "size": "Any size"
+      },
+      "Skipjack Herring": {
+        "keep": "100 a day",
+        "size": "Any size"
+      },
+      "Rainbow Trout": {
+        "keep": "7 a day, all trout combined",
+        "size": "Any size",
+        "note": "You need the trout license to fish for trout."
+      }
+    },
+    "waters": [
+      {
+        "id": "liberty-pond",
+        "name": "Liberty Park pond",
+        "spots": [
+          "seed-liberty-park"
+        ],
+        "summary": "Keep bass, bluegill and catfish of any size. Release crappie under 10 inches.",
+        "limits": {
+          "Channel Catfish": {
+            "keep": "5 a day, all catfish combined",
+            "size": "Any size"
+          },
+          "Blue Catfish": {
+            "keep": "5 a day, all catfish combined",
+            "size": "Any size"
+          },
+          "Flathead Catfish": {
+            "keep": "5 a day, all catfish combined",
+            "size": "Any size"
+          }
+        },
+        "notes": [
+          "TWRA lists this pond as \"Liberty Park Lake (Clarksville)\" with its own catfish limit. Everything else follows the statewide limits.",
+          "The Cumberland River bank and marina in the same park are different water with different limits. Pick \"Cumberland River\" for those.",
+          "Park areas are listed as open dawn to dusk. Read the signs at the pond, because posted rules win.",
+          "It isn't on TWRA's 2026-27 winter trout stocking list. The Clarksville stocking is at Billy Dunlop Park (next one planned February 4, 2027)."
+        ],
+        "sources": [
+          {
+            "label": "TWRA exceptions by lake",
+            "url": "https://www.tn.gov/twra/fishing-regs/fishing-regulation-exceptions.html"
+          },
+          {
+            "label": "TWRA statewide limits",
+            "url": "https://www.tn.gov/twra/fishing-regs/statewide-creel-length-limits.html"
+          }
+        ]
+      },
+      {
+        "id": "cumberland",
+        "name": "Cumberland River (Barkley Reservoir)",
+        "spots": [
+          "seed-mcgregor-riverwalk",
+          "seed-red-river-mouth",
+          "seed-lock-b",
+          "seed-cheatham-tailwater"
+        ],
+        "summary": "Largemouth and smallmouth bass must be 15 inches or longer here.",
+        "limits": {
+          "Largemouth Bass": {
+            "keep": "5 a day, all black bass combined",
+            "size": "15 inches or longer"
+          },
+          "Smallmouth Bass": {
+            "keep": "5 a day, all black bass combined",
+            "size": "15 inches or longer"
+          },
+          "Crappie": {
+            "keep": "20 a day",
+            "size": "10 inches or longer"
+          }
+        },
+        "notes": [
+          "The river from Cheatham Dam down through Clarksville is part of Barkley Reservoir, which has its own limits. They also cover the mouths of creeks and the Red River up to the reservoir's full-pool level.",
+          "Not sure if you're still on reservoir water? Release bass under 15 inches and keep no more than 15 crappie, and you're legal on either side of the line.",
+          "Below Cheatham Dam: snagging is closed within 100 yards of the dam. In a boat, everyone must wear a life jacket in the marked hazard area.",
+          "Skipjack and shad can't be carried away from this water alive."
+        ],
+        "sources": [
+          {
+            "label": "TWRA: Barkley Reservoir",
+            "url": "https://www.tn.gov/content/tn/twra/fishing/where-to-fish/west-tennessee-r1/barkley-reservoir.html"
+          },
+          {
+            "label": "TWRA statewide limits",
+            "url": "https://www.tn.gov/twra/fishing-regs/statewide-creel-length-limits.html"
+          },
+          {
+            "label": "TWRA live bait rules",
+            "url": "https://www.tn.gov/content/tn/twra/fishing-regs/live-bait-regs.html"
+          }
+        ]
+      },
+      {
+        "id": "streams",
+        "name": "Red River, West Fork, Yellow Creek and Port Royal",
+        "spots": [
+          "seed-red-river-ringgold",
+          "seed-port-royal",
+          "seed-west-fork-red",
+          "seed-yellow-creek"
+        ],
+        "summary": "Statewide limits: bass of any size, crappie 10 inches or longer.",
+        "limits": {},
+        "notes": [
+          "TWRA lists no special limits for these waters, so the statewide limits apply.",
+          "Close to the Cumberland, the lower Red River becomes Barkley Reservoir water, where largemouth and smallmouth must be 15 inches.",
+          "At Port Royal, state park rules also apply: no digging for bait and no fishing from road bridges."
+        ],
+        "sources": [
+          {
+            "label": "TWRA statewide limits",
+            "url": "https://www.tn.gov/twra/fishing-regs/statewide-creel-length-limits.html"
+          }
+        ]
+      },
+      {
+        "id": "dunbar",
+        "name": "Dunbar Cave (Swan Lake)",
+        "spots": [
+          "seed-dunbar-swan-lake"
+        ],
+        "summary": "State park lake: crappie of any size, and 5 catfish a day.",
+        "limits": {
+          "Crappie": {
+            "keep": "15 a day",
+            "size": "Any size"
+          },
+          "Channel Catfish": {
+            "keep": "5 a day, channel and blue combined",
+            "size": "Any size"
+          },
+          "Blue Catfish": {
+            "keep": "5 a day, channel and blue combined",
+            "size": "Any size"
+          }
+        },
+        "notes": [
+          "These are TWRA's limits for state park lakes without their own entry. The park can post stricter rules or close the lake, so check the sign or call the park office first.",
+          "State park rules: no digging for bait, no fishing from road bridges, and no releasing fish brought from elsewhere."
+        ],
+        "sources": [
+          {
+            "label": "TWRA exceptions by lake",
+            "url": "https://www.tn.gov/twra/fishing-regs/fishing-regulation-exceptions.html"
+          },
+          {
+            "label": "TWRA statewide limits",
+            "url": "https://www.tn.gov/twra/fishing-regs/statewide-creel-length-limits.html"
+          }
+        ]
+      }
+    ],
+    "release": [
+      "Alligator gar and shovelnose sturgeon: no harvest at all. Put them back immediately.",
+      "Paddlefish (long flat snout): may only be kept April 24 to May 31, 2 a day.",
+      "Any fish shorter than the minimum length, or inside a protected range (\"slot\"), for the water you are on.",
+      "Anything past your daily limit.",
+      "Any fish you can't identify. If you aren't sure, release it."
+    ],
+    "basics": [
+      "Carry your license. An officer may ask to see it and your fish, and refusing the inspection is against the law.",
+      "The $10 \"County of Residence\" license only covers natural bait like worms, crickets and corn in your home county. It does not cover artificial lures or minnows. Check which license you bought.",
+      "Fishing for trout takes the trout license as well (the Annual Trout Supplemental, or a license that includes trout).",
+      "Measure like this: lay the fish on a ruler, close its mouth, and squeeze the tail fin together. Don't stretch the mouth.",
+      "Keep fish whole until you are home. It is illegal to have a fish on the water or bank that has been cut so its species or length can't be told.",
+      "Carry no more than one daily limit while you are out. Your total at home and elsewhere can be two daily limits.",
+      "Use at most 3 hooks per rod. A treble hook counts as one.",
+      "Never move live fish or crayfish to different water, and don't dump leftover bait in the water. Put it in the trash.",
+      "Snagging game fish (jerking a bare hook through them) is illegal.",
+      "It is illegal to sell fish you catch without a commercial license.",
+      "On private land you need the owner's permission."
+    ],
+    "links": [
+      {
+        "label": "TWRA statewide limits",
+        "url": "https://www.tn.gov/twra/fishing-regs/statewide-creel-length-limits.html"
+      },
+      {
+        "label": "TWRA exceptions by lake",
+        "url": "https://www.tn.gov/twra/fishing-regs/fishing-regulation-exceptions.html"
+      },
+      {
+        "label": "TWRA licenses",
+        "url": "https://www.tn.gov/twra/license-sales.html"
+      },
+      {
+        "label": "TDEC fish advisories",
+        "url": "https://www.tn.gov/environment/program-areas/wr-water-resources/watershed-stewardship/bacteriological-and-fishing-advisories.html"
+      }
+    ]
+  }
 }

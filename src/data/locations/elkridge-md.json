@@ -501,5 +501,235 @@
       ]
     }
   ],
-  "spotsCredit": "Suggested spots, descriptions and tips were written by Claude (an AI assistant made by Anthropic) from general knowledge, with locations checked against OpenStreetMap and Esri aerial imagery. They can be wrong: verify access and rules locally."
+  "spotsCredit": "Suggested spots, descriptions and tips were written by Claude (an AI assistant made by Anthropic) from general knowledge, with locations checked against OpenStreetMap and Esri aerial imagery. They can be wrong: verify access and rules locally.",
+  "rules": {
+    "checked": "December 30, 2026",
+    "edition": "Maryland's 2026 guide, plus the DNR changes that start January 1, 2027. Dates shown as 2026 may shift in the 2027 guide.",
+    "base": {
+      "Largemouth Bass": {
+        "keep": "5 a day, all bass combined",
+        "size": "12 inches or longer",
+        "note": "Only June 16 to the end of February. Release all bass March 1 to June 15."
+      },
+      "Smallmouth Bass": {
+        "keep": "5 a day, all bass combined",
+        "size": "12 inches or longer",
+        "note": "Only June 16 to the end of February. Release all bass March 1 to June 15."
+      },
+      "Bluegill": {
+        "keep": "15 a day, all sunfish combined",
+        "size": "Any size"
+      },
+      "Pumpkinseed": {
+        "keep": "15 a day, all sunfish combined",
+        "size": "Any size"
+      },
+      "Green Sunfish": {
+        "keep": "15 a day, all sunfish combined",
+        "size": "Any size"
+      },
+      "Redear Sunfish": {
+        "keep": "15 a day, all sunfish combined",
+        "size": "Any size"
+      },
+      "Rock Bass": {
+        "keep": "15 a day, all sunfish combined",
+        "size": "Any size"
+      },
+      "Crappie": {
+        "keep": "15 a day",
+        "size": "Any size"
+      },
+      "Channel Catfish": {
+        "keep": "5 a day",
+        "size": "Any size"
+      },
+      "Rainbow Trout": {
+        "keep": "2 a day, all trout combined",
+        "size": "Any size",
+        "note": "You need a trout stamp to keep trout."
+      },
+      "Yellow Perch": {
+        "keep": "5 a day",
+        "size": "9 inches or longer"
+      },
+      "White Perch": {
+        "keep": "No daily limit",
+        "size": "Any size"
+      },
+      "Common Carp": {
+        "keep": "15 a day",
+        "size": "Any size"
+      },
+      "Chain Pickerel": {
+        "keep": "5 a day",
+        "size": "14 inches or longer"
+      },
+      "Northern Snakehead": {
+        "keep": "No daily limit",
+        "size": "Any size",
+        "note": "Invasive. Kill it if you keep it: having a live one is illegal."
+      }
+    },
+    "waters": [
+      {
+        "id": "patapsco-park",
+        "name": "Patapsco River, Avalon to Ilchester",
+        "spots": [
+          "seed-md-avalon",
+          "seed-md-glen-artney",
+          "seed-md-orange-grove",
+          "seed-md-bloede"
+        ],
+        "summary": "Stocked trout water: 5 trout a day. Closed to all fishing for part of March.",
+        "limits": {
+          "Rainbow Trout": {
+            "keep": "5 a day, all trout combined",
+            "size": "Any size",
+            "note": "You need a trout stamp to keep trout. Release all brook trout."
+          }
+        },
+        "notes": [
+          "In March, stocked areas marked \"Closure 1\" shut to all fishing until opening day (March 8 to 28 in 2026). Check the DNR for the 2027 dates. This stretch is Closure 1.",
+          "The put-and-take area runs from the B&O viaduct at Relay up to Ilchester Road. Below the viaduct the river is tidal, with different limits and a tidal license."
+        ],
+        "sources": [
+          {
+            "label": "MD freshwater limits",
+            "url": "https://www.eregulations.com/maryland/fishing/freshwater-seasons-sizes-limits/"
+          },
+          {
+            "label": "MD put-and-take trout areas",
+            "url": "https://www.eregulations.com/maryland/fishing/put-and-take-trout-fishing-areas"
+          }
+        ]
+      },
+      {
+        "id": "patapsco-daniels",
+        "name": "Patapsco River at Daniels",
+        "spots": [
+          "seed-md-daniels"
+        ],
+        "summary": "Statewide limits here, but bass are catch-and-release just downstream.",
+        "limits": {},
+        "notes": [
+          "From Interstate 70 down to Frederick Road (MD 144), release every largemouth and smallmouth bass."
+        ],
+        "sources": [
+          {
+            "label": "MD freshwater limits",
+            "url": "https://www.eregulations.com/maryland/fishing/freshwater-seasons-sizes-limits/"
+          },
+          {
+            "label": "MD bass areas",
+            "url": "https://www.eregulations.com/maryland/fishing/bass-fishing"
+          }
+        ]
+      },
+      {
+        "id": "centennial-elkhorn",
+        "name": "Centennial Lake and Lake Elkhorn",
+        "spots": [
+          "seed-md-centennial",
+          "seed-md-elkhorn"
+        ],
+        "summary": "Stocked trout lakes: 5 trout a day, with no March closure.",
+        "limits": {
+          "Rainbow Trout": {
+            "keep": "5 a day, all trout combined",
+            "size": "Any size",
+            "note": "You need a trout stamp to keep trout. Release all brook trout."
+          },
+          "Yellow Perch": {
+            "keep": "10 a day",
+            "size": "Any size"
+          }
+        },
+        "notes": [
+          "The county or the Columbia Association can post stricter rules. Read the signs."
+        ],
+        "sources": [
+          {
+            "label": "MD freshwater limits",
+            "url": "https://www.eregulations.com/maryland/fishing/freshwater-seasons-sizes-limits/"
+          },
+          {
+            "label": "MD put-and-take trout areas",
+            "url": "https://www.eregulations.com/maryland/fishing/put-and-take-trout-fishing-areas"
+          }
+        ]
+      },
+      {
+        "id": "kittamaqundi",
+        "name": "Lake Kittamaqundi",
+        "spots": [
+          "seed-md-kittamaqundi"
+        ],
+        "summary": "Statewide non-tidal limits.",
+        "limits": {
+          "Yellow Perch": {
+            "keep": "10 a day",
+            "size": "Any size"
+          }
+        },
+        "notes": [
+          "The Columbia Association can post stricter rules. Read the signs."
+        ],
+        "sources": [
+          {
+            "label": "MD freshwater limits",
+            "url": "https://www.eregulations.com/maryland/fishing/freshwater-seasons-sizes-limits/"
+          }
+        ]
+      },
+      {
+        "id": "little-patuxent",
+        "name": "Little Patuxent River (Savage)",
+        "spots": [
+          "seed-md-savage"
+        ],
+        "summary": "Statewide non-tidal limits.",
+        "limits": {},
+        "notes": [],
+        "sources": [
+          {
+            "label": "MD freshwater limits",
+            "url": "https://www.eregulations.com/maryland/fishing/freshwater-seasons-sizes-limits/"
+          }
+        ]
+      }
+    ],
+    "release": [
+      "American shad, hickory shad, river herring (alewife and blueback) and sturgeon: closed. Release them.",
+      "Brook trout in stocked \"put-and-take\" areas.",
+      "Bass from March 1 to June 15 in non-tidal water.",
+      "Any fish under the minimum length, out of season, or past your daily limit.",
+      "Any fish you can't identify. If you aren't sure, release it."
+    ],
+    "basics": [
+      "Carry your license. Anglers 16 and older need one, and the type depends on whether the water is tidal.",
+      "Measure on a flat ruler with the mouth closed before you decide to keep a fish.",
+      "Bass, chain pickerel, walleye and striped bass can't be used as bait.",
+      "You can have at most two daily limits of most non-tidal fish in your possession.",
+      "Never move live fish to different water, and don't dump leftover bait."
+    ],
+    "links": [
+      {
+        "label": "MD freshwater limits",
+        "url": "https://www.eregulations.com/maryland/fishing/freshwater-seasons-sizes-limits/"
+      },
+      {
+        "label": "MD put-and-take trout areas",
+        "url": "https://www.eregulations.com/maryland/fishing/put-and-take-trout-fishing-areas"
+      },
+      {
+        "label": "MD bass areas",
+        "url": "https://www.eregulations.com/maryland/fishing/bass-fishing"
+      },
+      {
+        "label": "DNR rule changes",
+        "url": "https://dnr.maryland.gov/fisheries/Pages/regulations/changes.aspx"
+      }
+    ]
+  }
 }

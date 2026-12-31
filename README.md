@@ -167,7 +167,7 @@ src/
     gear.js                    "My Tackle Box": your gear and how to use it
     basics.js                  Fishing Basics lessons + glossary
   components/                  Layout, InfoTip, cards, charts, sign-in, conditions & river cards
-  pages/                       Home, FishGuide, FishDetail, LogCatch, Journal, Insights, MapPage, Learn, GearGuide, Basics, Safety
+  pages/                       Home, FishGuide, FishDetail, LogCatch, Journal, Insights, MapPage, Learn, GearGuide, Basics, Rules, Safety
 ```
 
 ### Data model (Firestore)
@@ -218,11 +218,13 @@ To switch to Firebase Storage later:
 
 1. Copy `src/data/locations/clarksville-tn.json` to e.g. `src/data/locations/knoxville-tn.json`.
 2. Edit: `id`, `name`, `region`, `center`, `zoom`, `timezone`, `usgs.bbox` (`west,south,east,north`) and `usgs.preferName`
-   (main river name), `commonSpecies`, `regulations`, `advisories`, `bankSafety` (local safety tips), and the `spots`
+   (main river name), `commonSpecies`, `regulations`, `rules` (limits per water, see below), `advisories`, `bankSafety` (local safety tips), and the `spots`
    (mark them `"approximate": true`).
    - A spot's `type` picks its pin: words like *pier/bay/shore/tidal* → Pier & bay, *river/dam* → River, *creek/stream* → Creek, anything else → Lake.
    - Optional `photos: [{ "file": "Exact Commons file name.jpg", "caption": "..." }]`. Find photos at
      <https://commons.wikimedia.org> and copy the file name without the `File:` prefix. Every spot also gets an aerial view automatically.
+   - `rules`: `base` holds the state's limits by species, and each entry in `waters` lists its spot ids plus only the limits that differ.
+     Every spot must belong to one water. Update `checked` and `edition` whenever you re-read the regulations (Tennessee's change each August, Maryland's each January).
 3. Register it in `src/data/locations/index.js`.
 
 The location picker in the header appears automatically. Weather, gauges, the map, the Fish Guide, and Insights all
