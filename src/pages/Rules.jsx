@@ -67,6 +67,24 @@ function LocationRules({ location }) {
         </p>
       </section>
 
+      {rules.minimums && (
+        <section className="card space-y-2 text-sm">
+          <h2 className="text-lg">📐 Minimum lengths, and where they apply</h2>
+          <p className="leading-relaxed">Put back anything shorter than this. The other fish you're likely to catch have no minimum length.</p>
+          <ul className="divide-y divide-slate-100">
+            {rules.minimums.map((m) => (
+              <li key={m.fish} className="py-2">
+                <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
+                  <span className="font-semibold text-slate-900">{m.fish}</span>
+                  <Badge tone="amber">{m.size} or longer</Badge>
+                </div>
+                <p className="text-slate-600">{m.where}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       <section className="card space-y-2 text-sm">
         <h2 className="text-lg">↩️ Always put these back</h2>
         <ul className="list-disc space-y-1.5 pl-5 leading-relaxed">{rules.release.map((t) => <li key={t}>{t}</li>)}</ul>

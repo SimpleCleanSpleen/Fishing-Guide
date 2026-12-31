@@ -728,6 +728,33 @@
         "label": "TDEC fish advisories",
         "url": "https://www.tn.gov/environment/program-areas/wr-water-resources/watershed-stewardship/bacteriological-and-fishing-advisories.html"
       }
+    ],
+    "minimums": [
+      {
+        "fish": "Crappie",
+        "size": "10 inches",
+        "where": "Everywhere here except Dunbar Cave, where any size is fine."
+      },
+      {
+        "fish": "Largemouth and smallmouth bass",
+        "size": "15 inches",
+        "where": "Cumberland River only (Barkley Reservoir, including creek mouths). Any size in the Liberty Park pond, Dunbar Cave, and the creeks and rivers above the reservoir."
+      },
+      {
+        "fish": "Sauger",
+        "size": "15 inches",
+        "where": "Everywhere here."
+      },
+      {
+        "fish": "Striped and hybrid striped bass",
+        "size": "15 inches",
+        "where": "Everywhere here."
+      },
+      {
+        "fish": "Walleye",
+        "size": "16 inches",
+        "where": "Everywhere here."
+      }
     ]
   }
 }
